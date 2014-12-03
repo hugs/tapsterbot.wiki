@@ -22,7 +22,7 @@
 ### Assembly
   - Stylus holder
   - Lower arms
-  - Upper arm component
+  - Upper arms
   - Upper arm to top plate
   - Side plates to top plate
   - Bottom plate to side plates
