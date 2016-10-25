@@ -147,7 +147,7 @@ _____________________
 
 #Configuring Tapster
 
-Tapster's configuration file is config.js, located in the software folder, which you are free to edit. Many of the values should be left alone -- these are marked as such. The rest you can modify to change the speed, accuracy, and smoothness of the Tapster's functions. 
+Tapster's configuration file is ik.js, located in the software folder, which you are free to edit. Many of the values should be left alone -- these are marked as such. The rest you can modify to change the speed, accuracy, and smoothness of the Tapster's functions. 
 
 
 ###Do not change:
@@ -163,7 +163,7 @@ Tapster's configuration file is config.js, located in the software folder, which
 * **delay** is the amount of delay to be used in SVGReader commands. Each command will take *delay* milliseconds or more to complete. A higher value of delay will result in more accurate and smoother drawings, at the expense of making it slower; a lower value will result in a less accurate and less smooth drawing, but will be much faster. **Default**: 150
 * **defaultEaseType** is the default easing algorithm to be used when none is specified. For the list of easing algorithms, look at motion.js. A value of "none" means that unless specified, no easing algorithm should be used. **Default**: "linear"
 
-It is possible to specify a configuration file other than the default config.js. When launching bot.js, input the path to the config file as a string parameter.
+It is possible to specify a configuration file other than the default ik.js. When launching bot.js, input the path to the config file as a string parameter.
 
 ###Step 1: Launch bot.js
 
@@ -200,7 +200,7 @@ This is what the the mount should look like at its out_min value
 This is what the mount should look like at its out_max value
 <br><br>
 
-The values should be put in config.js in the out_min and out_max variables for each servo. 
+The values should be put in ik.js in the out_min and out_max variables for each servo. 
 
 ______________________
 
@@ -239,7 +239,7 @@ Plug the USB cable into a different port and re-launch.
 
 The servo to pin wiring is probably messed up. Double check that the servos are connected to the correct pins, and that the wires are oriented properly (black to ground, yellow to signal).
 
-If those are correct and the bot is still messed up, check the calibration values in the config.js file. If they are wrong they will mess up the mapping function and inaccurate values will be returned.
+If those are correct and the bot is still messed up, check the calibration values in the ik.js file. If they are wrong they will mess up the mapping function and inaccurate values will be returned.
 
 ###The arms pop off when the bot moves
 
